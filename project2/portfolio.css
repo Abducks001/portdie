@@ -1,0 +1,193 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.top{
+    width: 100%;
+    height: 130px;
+    background-color: grey;
+}
+.down{
+    margin-top: 30px;
+    margin-left: 30px;
+}
+/* a{
+    text-decoration: none;
+    color: white;
+    margin-left: 300px;
+    font-size: 25px;
+    margin-top: -1000px !important;
+} */
+.links, .social:hover{
+    color: green;
+}
+.links, .social{
+    margin-top: -25px !important;
+    text-decoration: none;
+    color: white;
+    margin-left: 250px;
+    font-size: 25px;
+}
+.body{
+    display: flex;
+    background-color: black;
+    width: 100%;
+    height: 600px;
+    opacity: 0.8;
+}
+.ade{
+    width: 1000px;
+    height: 400px;
+    background-color: grey;
+    margin-top: 100px;
+    margin-left: 40px;
+    border-radius: 10px;
+    opacity: 1 !important;
+}
+.poju{
+    font-size: 35px;
+    color: white;
+    margin-top: 20px;
+    margin-left: 30px;
+    word-spacing: 15px;
+}
+.dive{
+    color: lightgreen;
+    font-size: 20px;
+    font-family:'Courier New', Courier, monospace;
+    margin-left: 30px;
+}
+.port{
+    text-decoration: none;
+    color: white;
+}
+.three{
+    margin-left: 90px;
+    margin-top: 40px;
+    opacity: 1 !important;
+    border-radius: 10px;
+
+}
+.side-bar{
+    display: none;
+}
+.sidebar{display: none;}
+@media screen and (max-width: 480px) {
+  .top {
+    position: fixed;
+    height: 130px; /* Make sure this matches your top bar height */
+    background: grey;
+    display: flex;
+    align-items: center;
+    padding: 0 16px;
+    z-index: 100000000;
+  }
+  .links {
+    display: none !important;
+  }
+  .side-bar {
+    display: block;
+    position: absolute;
+    top: 48px;
+    right: 50px;
+    font-size: 2rem;
+    cursor: pointer;
+    z-index: 1100;
+    color: white;
+  }
+ .sidebar {
+    display: flex !important;
+    flex-direction: column;
+    position: fixed;
+    top: 130px; /* Start just below the top bar */
+    left: 0;
+    width: 100vw;
+    height: 280px; /* Or use calc(100vh - 130px) for full height below top bar */
+    background: black;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+    z-index: 1000;
+    transition: transform 3s;
+    transform: translateY(-100%);
+    padding: 0;
+    color: white !important;
+  }
+ .sidebar.active {
+    transform: translateY(0);
+    display: flex !important;
+  }
+  .sidebar .link{
+    display: flex !important;
+    flex-direction:column;
+    align-items:flex-start;
+    padding: 20px 20px 0 20px;
+    gap: 58px;
+    margin-top: 0 !important;
+    color: white !important;
+    width: 100%;
+    margin-left: -100px;
+    margin-top: 10px !important;
+    font-size: 20px !important;
+  }
+  /* .sidebar .link .social:hover{
+    color: green !important;
+    text-decoration: underline;
+  } */
+  .top .links{
+    display: none !important;
+  }
+  .social{
+    color: white;
+    /* font-size: 20px !important; */
+  }
+    .sidebar .link a {
+    display: block !important;
+    color: white;
+    font-size: 20px;
+    text-decoration: none;
+    padding: 6px 0;
+    font-size: 25px !important;
+  }
+  .sidebar .link a:hover{
+    color: green !important;
+  }
+.down{
+  margin-top: -15px !important ;
+}
+  .ade {
+    width: 100vw !important;
+    box-sizing: border-box;
+    padding: 16px 8px;
+    text-align:center;
+    margin: 0 auto;
+    background: grey; /* or your preferred background */
+  }
+  .three {
+    display: block;
+    width: 100vw !important;
+    max-width: 100vw !important;
+    height: auto;
+    margin: 0 auto;
+  }
+  .body{
+    display: block;
+    /* height: 1400px; */
+  }
+  .poju{
+    margin-top: 130px;
+    font-size: 26px;
+    margin-left: 1px;
+  }
+  .dive{
+    margin-left: -5px;
+  }
+}
+@media screen and (min-width: 481px) {
+  .links {
+    display: flex !important;
+    gap: 24px;
+    align-items: center;
+  }
+  .side-bar, .sidebar {
+    display: none !important;
+  }
+}
